@@ -39,8 +39,8 @@ class Bibers < Formula
 
   def caveats
     <<~EOS
-      bibers is a drop-in replacement for biber 2.22 (biblatex 3.22).
-      It is installed next to biber; nothing uses it until you say so.
+      bibers is a drop-in replacement for biber 2.23 (biblatex 3.23).
+      It does not replace or override your system's biber by default.
       To make latexmk (and VS Code's LaTeX Workshop) use it, add this
       line to ~/.latexmkrc, and delete it to switch back to biber:
         $biber = '#{HOMEBREW_PREFIX}/bin/bibers %O %S';
