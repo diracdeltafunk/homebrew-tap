@@ -11,23 +11,23 @@ class Bibers < Formula
   # The macOS archive is a universal binary (Apple silicon and Intel).
   on_macos do
     on_arm do
-      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v0.1.0/bibers-0.1.0-universal-apple-darwin.tar.gz"
-      sha256 "6700d44c57a8f38db9ea1ccfb89edb5388c04b75fb371b43007912b6061274f9"
+      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v2.23.0/bibers-2.23.0-universal-apple-darwin.tar.gz"
+      sha256 "e9a280ba24efde64efa038e104e3c8fedd33ac51888cdebd188b231ae8e31d21"
     end
     on_intel do
-      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v0.1.0/bibers-0.1.0-universal-apple-darwin.tar.gz"
-      sha256 "6700d44c57a8f38db9ea1ccfb89edb5388c04b75fb371b43007912b6061274f9"
+      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v2.23.0/bibers-2.23.0-universal-apple-darwin.tar.gz"
+      sha256 "e9a280ba24efde64efa038e104e3c8fedd33ac51888cdebd188b231ae8e31d21"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v0.1.0/bibers-0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "063e89ee0e02a58ab3b13db9d13615e142a0c6730c4ee0135d085c9e0192c948"
+      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v2.23.0/bibers-2.23.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "81e9af4f6923fac26278a14449b817bdb3e6ab7730129c1caf6ea6ea3f71c9fa"
     end
     on_intel do
-      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v0.1.0/bibers-0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "24bddb84b4d2fc78b3f8e433ac22ce8556dd0acfd666646837bbd1177bc03ab9"
+      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v2.23.0/bibers-2.23.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "983c95521e3cb4cf42bd64f04f2113956d4268230dde668bb090b84376fa84e2"
     end
   end
 
@@ -40,8 +40,10 @@ class Bibers < Formula
   def caveats
     <<~EOS
       bibers is a drop-in replacement for biber 2.22 (biblatex 3.22).
-      To make latexmk use it, add this line to ~/.latexmkrc:
-        $biber = 'bibers %O %S';
+      It is installed next to biber; nothing uses it until you say so.
+      To make latexmk (and VS Code's LaTeX Workshop) use it, add this
+      line to ~/.latexmkrc, and delete it to switch back to biber:
+        $biber = '#{HOMEBREW_PREFIX}/bin/bibers %O %S';
       For other editors and build tools, see:
         https://github.com/diracdeltafunk/bibe-rs#using-bibers-instead-of-biber
     EOS
