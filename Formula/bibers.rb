@@ -11,23 +11,23 @@ class Bibers < Formula
   # The macOS archive is a universal binary (Apple silicon and Intel).
   on_macos do
     on_arm do
-      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v2.23.0/bibers-2.23.0-universal-apple-darwin.tar.gz"
-      sha256 "e9a280ba24efde64efa038e104e3c8fedd33ac51888cdebd188b231ae8e31d21"
+      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v2.24.0/bibers-2.24.0-universal-apple-darwin.tar.gz"
+      sha256 "9144ed866006fdfd07297d8f7ca67fe8189b9a40cd2e31a5252ef06807ec7e86"
     end
     on_intel do
-      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v2.23.0/bibers-2.23.0-universal-apple-darwin.tar.gz"
-      sha256 "e9a280ba24efde64efa038e104e3c8fedd33ac51888cdebd188b231ae8e31d21"
+      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v2.24.0/bibers-2.24.0-universal-apple-darwin.tar.gz"
+      sha256 "9144ed866006fdfd07297d8f7ca67fe8189b9a40cd2e31a5252ef06807ec7e86"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v2.23.0/bibers-2.23.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "81e9af4f6923fac26278a14449b817bdb3e6ab7730129c1caf6ea6ea3f71c9fa"
+      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v2.24.0/bibers-2.24.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "0bea1339c5e169a2933d03c7b343f483a8753438052f08e09b60ab4d1f791b19"
     end
     on_intel do
-      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v2.23.0/bibers-2.23.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "983c95521e3cb4cf42bd64f04f2113956d4268230dde668bb090b84376fa84e2"
+      url "https://github.com/diracdeltafunk/bibe-rs/releases/download/v2.24.0/bibers-2.24.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ebd2bf57842c59f6148044ad9074edd25de99dd66041cea5fdb893d30451eee7"
     end
   end
 
@@ -39,7 +39,7 @@ class Bibers < Formula
 
   def caveats
     <<~EOS
-      bibers is a drop-in replacement for biber 2.23 (biblatex 3.23).
+      bibers is a drop-in replacement for biber 2.24 (biblatex 3.23).
       It does not replace or override your system's biber by default.
       To make latexmk (and VS Code's LaTeX Workshop) use it, add this
       line to ~/.latexmkrc, and delete it to switch back to biber:
